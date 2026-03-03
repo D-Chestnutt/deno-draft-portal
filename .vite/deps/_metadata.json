@@ -1,0 +1,46 @@
+{
+  "hash": "66aa7fb5",
+  "configHash": "0a25963d",
+  "lockfileHash": "e3b0c442",
+  "browserHash": "e492b287",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/.deno/react@18.3.1/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "d73a1fb8",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../node_modules/.deno/react-dom@18.3.1/node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "5b8dd6d2",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/.deno/react@18.3.1/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "e13f2e99",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../node_modules/.deno/react@18.3.1/node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "981a6807",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/.deno/react-dom@18.3.1/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "7e49c2b7",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-J6LZT5K7": {
+      "file": "chunk-J6LZT5K7.js"
+    },
+    "chunk-2R33RJJT": {
+      "file": "chunk-2R33RJJT.js"
+    }
+  }
+}
